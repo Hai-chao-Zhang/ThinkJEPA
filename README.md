@@ -1,3 +1,5 @@
+
+
 # ThinkJEPA: Empowering Latent World Models with Large Vision-Language Reasoning Model
 
 <p align="center">
@@ -63,6 +65,7 @@ thinkjepa/
 │   ├── thinker_train.py
 │   ├── thinker_predictor.py
 │   ├── models.py
+│   ├── checkpoint_paths.py
 │   ├── rebuild_causal_cache.py
 │   ├── build_video_cache_splits.py
 │   ├── build_portable_hdf5_bundle.py
